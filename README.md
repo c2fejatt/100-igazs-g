@@ -1,11 +1,13 @@
-Menő projekt
+# Menő projekt
 
-ez a nóta nóta nóta nóta körbe jár
+## ez a nóta nóta nóta nóta körbe jár
 
-krézi stuff
+### krézi stuff
 
-nagyon krézi
+- nagyon krézi
 
 legalsó krézi
 
-ez stíluselem segítségével van megcsinálva
+## ez stíluselem segítségével van megcsinálva!
+
+![alt text](<cuki kis metronóm kezelőfelület.png>)
