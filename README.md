@@ -8,6 +8,6 @@
 
 legalsó krézi
 
-## ez stíluselem segítségével van megcsinálva!
+## Kép:
 
 ![alt text](<cuki kis metronóm kezelőfelület.png>)
